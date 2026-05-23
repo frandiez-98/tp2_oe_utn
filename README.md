@@ -68,3 +68,15 @@
 
 
 
+
+## Resultados obtenidos
+
+El script realiza un análisis básico de ventas comerciales utilizando Python y pandas.
+
+Entre las funcionalidades principales se incluyen:
+- cálculo de ventas totales
+- identificación de la venta máxima
+- análisis temporal mensual
+- generación automática de gráficos
+
+Los resultados gráficos se exportan automáticamente en la carpeta /resultados.
